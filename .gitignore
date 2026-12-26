@@ -1,0 +1,16 @@
+# Signing secrets: never commit these
+*.keystore
+*.jks
+keystore-password.txt
+*.properties
+
+# Build output (APKs are published under GitHub Releases)
+build/
+*.apk
+*.idsig
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+dist/
