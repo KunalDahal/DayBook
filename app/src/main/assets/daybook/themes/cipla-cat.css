@@ -1,0 +1,2 @@
+/* cipla-cat: the default theme. Loaded last, so a theme can override any style. */
+:root{--ink:#302b26;--paper:#fcf9f2;--line:#e7dfd2;--muted:#796e61;--leaf:#e1e9cf;--green:#51683d;--peach:#ffdbb3;--orange:#aa4d24;--side:clamp(215px,17.8vw,272px);--gap:clamp(15px,1.45vw,24px);--pad:clamp(17px,1.6vw,27px);--radius:22px}

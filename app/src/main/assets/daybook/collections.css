@@ -1,0 +1,143 @@
+.nav{gap:10px;padding-inline:10px}
+.nav.active:after{flex-shrink:0}
+.monthHero .calendarFilter{position:absolute;right:18px;top:16px;background:#fffdf6f5;box-shadow:0 3px 10px #563b2026}
+.monthGrid .dateCell{flex-direction:column;gap:3px;min-width:0;padding:2px;position:relative;overflow:hidden}
+.moodStrip,.amountWater{display:flex;justify-content:center;align-items:center;gap:1px;font:clamp(11px,1.23vw,18px)/1.1 Nunito}
+.amountWater svg{width:clamp(13px,1.45vw,20px)}
+.cost{font:700 clamp(10px,1.1vw,16px) Nunito;max-width:100%;line-height:1.1}
+.monthGrid .photoTile img{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;filter:brightness(.74)}
+.monthGrid .photoTile span{z-index:1;color:white;text-shadow:0 1px 4px #201906}
+.photoMonth{margin-bottom:12px}
+.dailyPhoto{margin-top:var(--gap)}
+.dayImage,.dayImage img{width:100%;border-radius:15px;max-height:360px;object-fit:cover}
+.dayImage{overflow:hidden;cursor:zoom-in}
+.noPhoto{display:flex;align-items:center;justify-content:center;gap:14px;background:#f9f5ea;border:1px dashed #dfd3bd;border-radius:16px;color:#897b67;min-height:108px}
+.fullPhoto{display:block;width:100%;max-height:71vh;object-fit:contain}
+dialog:has(.fullPhoto){width:min(96vw,1260px)}
+.illustration{
+  --wash:#fee3ba;--scene:0.3%;position:relative;isolation:isolate;
+  border-radius:24px;overflow:hidden;background:var(--wash);
+  display:flex;align-items:center;min-height:clamp(190px,17vw,260px);padding:24px 4%;
+}
+.illustration:before{content:'';position:absolute;inset:0 0 0 auto;width:min(100%,max(71%,650px));background:linear-gradient(90deg,var(--wash),transparent 50%),url(art/collections.png) right var(--scene)/100% 307% no-repeat;z-index:-1}
+.illustration.cinema{--wash:#181937;--scene:50%;color:#fff6ea}
+.illustration.post{--wash:#e7f0df;--scene:99.7%}
+.illustration.wishes,.illustration.insight{margin-bottom:var(--gap)}
+.illustration.wishes{--wash:#ffe6bf;--scene:0.5%}
+.illustration.insight{--wash:#e2e9c7;--scene:99.5%}
+.illustration:is(.wishes,.insight):before{
+ background-image:linear-gradient(90deg,var(--wash),transparent 50%),url(art/adventures.png);
+ background-size:100% 100%,100% 202%;
+ background-position:0 0,right var(--scene)
+}
+.insight .modes{width:fit-content;max-width:100%}
+.cinema .primary{background:#ffdcaf;color:#372a28}
+.cinema .primary:hover:not(:disabled){background:#fff1df}
+.illustration p{margin:5px 0 17px;font-weight:700}
+.filterRow{margin:18px 0;gap:7px}
+.filterRow button{padding:7px 15px;font-size:14px;min-height:36px}
+.filterRow .soft{background:#536a40;color:#fff}
+.shelves,.posterGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,205px),1fr));gap:24px}
+.shelves{position:relative;isolation:isolate;padding:32px 25px 30px;gap:36px 28px;overflow:hidden;border:1px solid #d9c09a;border-radius:22px;background:repeating-linear-gradient(90deg,#8a5a2a0a 0 2px,transparent 2px 84px),linear-gradient(105deg,#fff4dc,#f0d8b2);box-shadow:inset 0 18px 30px -12px #6b3a1455}
+.shelves:after{content:'';position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:inherit;box-shadow:inset 16px 0 20px -14px #4a250a73,inset -16px 0 20px -14px #4a250a73}
+.bookTile,.posterCard{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;min-width:0;text-align:left;gap:6px}
+/* Each tile draws a full-width plank; tiles in one row line up into one shelf. */
+.ledge{position:relative;padding-bottom:30px;margin-bottom:16px}
+.ledge:before,.ledge:after{content:'';position:absolute;left:-100vw;right:-100vw;pointer-events:none}
+.ledge:before{bottom:16px;height:27px;background:repeating-linear-gradient(90deg,#6d3c1414 0 1px,transparent 1px 37px,#fff2d61f 37px 39px,transparent 39px 97px),linear-gradient(#93602f,#c68d52 30%,#e9bd82)}
+.ledge:after{bottom:0;height:16px;background:repeating-linear-gradient(90deg,#4d260b1f 0 1px,transparent 1px 53px),linear-gradient(#ffe2b2 0 2px,#c68f56 2px,#955f32);box-shadow:0 9px 8px -3px #5a301247,0 20px 24px -5px #5a301240}
+.bookTile>:not(.ledge){position:relative;z-index:1}
+.bookTile:hover:not(:disabled){background:transparent}
+.bookTile:active:not(:disabled){transform:none}
+.boundBook{width:100%;aspect-ratio:.69;position:relative;overflow:hidden;background:#946042;border-radius:5px 10px 10px 5px;box-shadow:inset 0 0 0 1px #74462745,2px 3px #ffefd1,3px 5px #a67a55,4px 9px 13px #522b123b;transition:transform .2s}
+.ledge .boundBook{z-index:1;box-shadow:inset 0 0 0 1px #74462745,2px 1px #ffefd1,4px 2px #f3dcb4,6px 3px #a67a55,0 7px 6px -2px #3b1c0699,10px 4px 16px #522b124d}
+.boundBook:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#2110046b,transparent 2%,#ffffff47 4%,#37180747 5%,transparent 7%,transparent 98%,#2110043d)}
+.boundBook img,.poster img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.cloth{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;outline:1px solid #efd7aa;outline-offset:-18px;background:linear-gradient(135deg,#667a5a,#263c32);color:#fae8c7;padding:26px;text-align:center}
+.cloth strong{font:700 clamp(18px,2vw,33px)/1.15 Georgia,serif}
+.cloth small{color:inherit}
+.bookTile:hover .boundBook,.posterCard:hover .poster{transform:translateY(-5px)}
+.bookTile>strong,.posterCard>strong{font:700 19px/1.2 DM;letter-spacing:-.035em}
+.bookTile small{color:#664a32}
+.bookTile .track{background:#fffdf1}
+.bookTile .track div{background:#677c4f}
+.posterGrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px}
+.posterCard{background:#222237;padding:10px 10px 16px;border-radius:19px;box-shadow:0 6px 16px #28253d19;color:#fffef5}
+.posterCard small{color:#d2cedd}
+.posterCard:hover:not(:disabled){background:#2b2a44}
+.posterCard .track{background:#45425b}
+.posterCard .track div{background:#f3c185}
+.posterCard>*:not(.poster){margin-inline:6px}
+.poster{aspect-ratio:2/3;position:relative;overflow:hidden;border-radius:12px;margin-bottom:7px;transition:transform .2s}
+.poster span,.poster em{position:absolute;left:10px;background:#151527da;backdrop-filter:blur(10px);padding:5px 11px;font:700 13px Nunito;color:#fff;border-radius:10px}
+.poster span{top:10px}.poster em{bottom:10px}
+dialog:has(.bookFocus),dialog:has(.feature){width:min(94vw,680px);background:linear-gradient(135deg,#fffdf7f7,#fff8eaf5);box-shadow:0 28px 90px #28213547}
+dialog::backdrop{backdrop-filter:blur(12px);background:radial-gradient(ellipse 70% 50% at 50% 45%,#f9f3e4b0,#38332f61)}
+.bookFocus,.feature{display:grid;grid-template-columns:minmax(110px,35%) 1fr;gap:24px;align-items:center}
+.feature{align-items:start}
+.feature img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:12px;box-shadow:0 7px 16px #1d192633}
+.feature p,.caption{white-space:pre-wrap;line-height:1.6;margin:10px 0}
+.complete{display:flex;align-items:center;gap:10px}
+.complete input{width:18px;height:18px;accent-color:var(--green)}
+.progressInputs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.envelope{display:flex;justify-content:flex-start;text-align:left;gap:16px;flex-wrap:wrap}
+.envelope:disabled{opacity:1;background:#f3efe7;color:#796f65}
+.stamp{display:grid;place-items:center;width:54px;aspect-ratio:1;background:#e3edcf;border:2px dashed white;outline:1px solid #ccdab4;color:#445934}
+.envelope:disabled .stamp{background:#e9ded0;outline-color:#dbc9b4}
+@media(max-width:900px){
+ .illustration:is(.wishes,.insight):before{background-size:100% 100%,auto 202%;background-position:0 0,76% var(--scene)}
+ .moodStrip{font-size:13px}.illustration:before{background-size:100% 100%,auto 306%;background-position:0 0,76% var(--scene)}
+ .illustration>div{max-width:56%}
+ .shelves,.posterGrid{grid-template-columns:repeat(auto-fill,minmax(175px,1fr))}
+}
+@media(max-width:600px){
+ .illustration:is(.wishes,.insight):before{background-image:linear-gradient(90deg,var(--wash) 10%,transparent 78%),url(art/adventures.png)}
+ .illustration.insight{align-items:flex-start}
+ .illustration.insight>div{max-width:100%;width:100%}
+ .insight .modes{gap:2px;flex-wrap:nowrap;margin-top:29px}
+ .insight .modes button{flex:1;padding:6px 8px}
+ .calendarFilter span{display:none}.monthHero .calendarFilter{right:9px;top:10px;padding:7px 10px;min-height:34px}
+ .moodStrip,.amountWater{display:grid;grid-template-columns:repeat(2,1fr);gap:0;font-size:11px}
+ .amountWater svg{width:9px}
+ .monthGrid .dateCell:has(.moodStrip,.amountWater,.cost){height:65px}
+ .cost{font-size:10px}
+ .shelves,.posterGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px;padding:12px 10px 20px}
+ .posterGrid{padding:0}.posterCard{padding:7px 7px 14px}.bookTile>strong,.posterCard>strong{font-size:16px}
+ .poster span,.poster em{font-size:11px;left:5px;padding:5px 7px}
+ .illustration{min-height:168px;padding:17px}
+ .illustration:before{background-image:linear-gradient(90deg,var(--wash) 10%,transparent 85%),url(art/collections.png);background-position:0 0,76% var(--scene)}
+ .illustration h1{font-size:24px}.illustration p{font-size:13px}
+ .bookFocus,.feature{gap:12px;grid-template-columns:34% minmax(0,1fr)}
+ .bookFocus .stack{gap:7px}
+ .cloth{padding:13px;outline-offset:-9px}
+}
+
+/* Bucket list cards */
+.wishGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:22px}
+.wishCard{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;min-width:0;padding:10px;text-align:left;background:#fffefa;border:1px solid var(--line);border-radius:22px;box-shadow:0 4px 10px #634c2514;transition:transform .2s,box-shadow .2s}
+.wishCard:hover:not(:disabled){background:#fffefa;transform:translateY(-6px);box-shadow:0 18px 32px #634c252e}
+.wishCard.done,.wishCard.done:hover:not(:disabled){background:#f1f5e6;border-color:#cbd8b2}
+.wishArt{position:relative;display:block;width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:15px;background:linear-gradient(145deg,#ffd9a8,#c3d3a0)}
+.wishArt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s,filter .35s}
+.wishCard:hover .wishArt img{transform:scale(1.06)}
+.wishCard.done .wishArt img{filter:saturate(.7) brightness(.9)}
+.wishBlank{position:absolute;inset:0;display:grid;place-items:center}
+.wishStamp{position:absolute;top:10px;right:10px;display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:30px;background:#51683d;color:#fff;font:700 13px Nunito;box-shadow:0 3px 10px #1f2b1640}
+.wishHint{position:absolute;bottom:12px;left:50%;transform:translate(-50%,8px);padding:6px 18px;border-radius:30px;background:#fffdf7ee;color:var(--ink);font-size:14px;opacity:0;transition:opacity .2s,transform .2s}
+.wishCard:hover .wishHint,.wishCard:focus-visible .wishHint{opacity:1;transform:translate(-50%,0)}
+.wishText{display:grid;gap:4px;padding:13px 6px 5px}
+.wishText strong{font:700 19px/1.25 DM,Nunito,sans-serif;letter-spacing:-.035em}
+.wishText small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;min-height:2.9em;font-weight:400}
+dialog:has(.wishFocus){width:min(94vw,520px)}
+.wishFocus{display:grid;grid-template-columns:minmax(0,1fr);gap:13px}
+.wishBig{position:relative;height:min(46vh,430px);min-height:180px;overflow:hidden;border-radius:18px;background:linear-gradient(145deg,#f8ead0,#e2e9cf)}
+.wishBig img{width:100%;height:100%;object-fit:contain}
+.wishFocus .caption{margin:0}
+.wishToggle{width:100%;min-height:50px;font-size:16px}
+.celebrate .wishStamp{animation:stamp .45s cubic-bezier(.2,1.8,.4,1) both}
+.burst{position:absolute;left:50%;top:50%;pointer-events:none}
+.burst i{position:absolute;width:8px;height:13px;border-radius:3px;background:var(--tone);opacity:0;animation:burst .9s ease-out}
+@keyframes stamp{from{transform:scale(2.4) rotate(-14deg);opacity:0}}
+@keyframes burst{from{opacity:1;transform:rotate(var(--turn)) translateY(0)}to{opacity:0;transform:rotate(var(--turn)) translateY(calc(var(--far) * -1)) rotate(120deg)}}
+@media(max-width:600px){.wishGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.wishCard{padding:7px;border-radius:17px}.wishText strong{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.celebrate .wishStamp,.burst i{animation:none}}

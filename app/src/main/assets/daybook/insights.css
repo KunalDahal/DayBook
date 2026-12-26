@@ -1,0 +1,85 @@
+.reports{gap:18px}
+.reportGroup,.reportContent,.plotPair,.plotCard,.historyBlock{min-width:0}
+.reportGroup{border-top:1px solid var(--line);padding-top:8px}
+.reportGroup summary{display:flex;align-items:center;cursor:pointer;gap:12px;list-style:none;padding:12px 0}
+.reportGroup>summary>span{display:grid;place-items:center;width:39px;height:39px;border-radius:14px;flex-shrink:0}
+.reportGroup summary>svg{margin-left:auto;transition:transform .15s}
+.reportGroup[open]>summary>svg,.historyBlock[open]>summary>svg{transform:rotate(90deg)}
+.reportGroup>summary h2{font-size:clamp(21px,2vw,29px)}
+.reportContent{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;padding-block:6px}
+.reports .metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+.metrics .stat{border-radius:18px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.metrics .stat h2{font-size:clamp(22px,2.2vw,33px);margin:5px 0}
+.metrics .stat small:last-child{margin-top:auto;font-size:13px;padding-top:7px}
+.plotPair{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.plotCard h3,.reportSub{font-size:20px;letter-spacing:-.035em}
+.plotCard>small{display:block;margin-top:4px}
+.reportSub{margin-block:10px 0;font-size:22px}
+.noChart{margin-top:14px;display:grid;place-items:center;background:#f9f6ee;border:1px dashed #e6dcca;border-radius:15px;color:var(--muted);font-size:14px;padding:24px 12px;text-align:center}
+.statLine{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(132px,100%),1fr));gap:14px;margin:0;background:#fffefa;padding:18px;border:1px solid var(--line);border-radius:17px}
+.statLine dt{color:var(--muted);font-size:14px}
+.statLine dd{margin:5px 0 0;font:bold 18px DM;letter-spacing:-.025em}
+.plotCard .statLine{border:0;padding:15px 0 0;grid-template-columns:repeat(2,minmax(0,1fr))}
+day-plot{display:flex;align-items:flex-start;min-width:0;min-height:232px;margin-top:13px}
+.plotScroll{flex:1;min-width:0;overflow-x:auto}
+day-plot svg{display:block;flex-shrink:0}
+day-plot text{font:12px Nunito,Arial,sans-serif;letter-spacing:normal;fill:#6d6358}
+day-plot .value{font-weight:bold;fill:var(--ink)}
+day-plot .axisName{font-weight:bold}
+day-plot line.grid{stroke:#ece7dd;stroke-dasharray:4 4}
+day-plot line.base{stroke:#d9d1c2}
+day-plot line.goal{stroke:#6e9aae;stroke-dasharray:6 4}
+.plotX{margin-top:2px;text-align:center;font-size:12px;font-weight:bold;color:#6d6358}
+.ringRow{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:20px}
+.ringPlot{display:grid;place-items:center;width:145px;height:145px;border-radius:50%;flex-shrink:0}
+.ringPlot>div{display:flex;flex-direction:column;align-items:center;justify-content:center;width:103px;height:103px;background:#fffefa;border-radius:50%}
+.ringPlot strong{font:700 26px DM}
+.ringList{flex:1 1 170px;min-width:0;max-height:225px;overflow:auto}
+.ringList>div{display:flex;align-items:center;gap:8px;padding:5px 3px;font-weight:700;font-size:14px}
+.ringList i,.mapKey span:before{display:inline-block;flex-shrink:0;border-radius:4px;width:11px;height:11px}
+.ringList b{margin-left:auto}
+.ringList small{display:block;font-size:12px;font-weight:400}
+.slotStats{margin-top:14px}
+#moodFilter{width:auto;padding:5px 9px;margin-top:10px;font-size:14px}
+.slotStats .bar{font-size:14px}
+.slotStats>div:last-child{display:flex;background:#f1ede5;height:10px;border-radius:8px;margin-top:5px;overflow:hidden}
+.historyBlock{border-radius:15px;border:1px solid var(--line);background:#fffefa;padding:0 15px}
+.historyBlock summary{font-weight:bold}
+.habitReportRow{width:100%;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) 62px 20px;gap:14px;text-align:left;border-top:1px solid var(--line);padding:14px 8px;border-radius:0}
+.habitReportRow:first-of-type{margin-top:10px}
+.habitReportRow small{display:block;font-weight:400}
+.habitReportRow>b{text-align:right;font-family:DM}
+.goalBar{display:grid;gap:5px;min-width:0;font-size:14px}
+.goalBar .track,.habitDetail .track{height:9px;background:#eae9df}
+.goalBar .track div,.habitDetail .track div{background:#81a064;border-radius:12px}
+.heatCalendar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:18px;margin-top:12px;max-height:425px;overflow:auto}
+.miniMonth{width:100%;max-width:350px;margin:auto;text-align:center}
+.miniMonth>div{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:6px}
+.miniMonth button{height:27px;border-radius:7px;background:#f2efe8;font-size:13px;color:#807767}
+.miniMonth button:hover:not(:disabled){box-shadow:inset 0 0 0 2px #394e28;background:#e7ebdb;color:#303827}
+.mapKey{display:flex;flex-wrap:wrap;gap:5px 12px;margin-top:14px;font-size:12px}
+.mapKey span:before{content:'';vertical-align:middle;margin-right:5px;background:#f2efe8}
+.miniMonth .none,.mapKey .none:before{background:#f5c5b2;color:#773d2a}
+.miniMonth .low,.mapKey .low:before{background:#f4dda3;color:#624a1b}
+.miniMonth .some,.mapKey .some:before{background:#cde2ae;color:#344926}
+.miniMonth .full,.mapKey .full:before{background:#6b894e;color:white}
+dialog:has(.habitDetail){width:min(785px,94vw)}
+.habitDetail .statLine{grid-template-columns:repeat(3,minmax(0,1fr));background:#f5f7ed}
+.habitDetail .history{max-height:320px}
+.habitDetail .track{height:6px;margin-top:5px}
+.outcome{font-weight:bold;color:#827768}
+.outcome.done{color:#4c732b}.outcome.miss{color:#9f4a32}
+@media(max-width:1080px){.plotPair{grid-template-columns:minmax(0,1fr)}.insight .modes button{padding:7px 10px}}
+@media(max-width:720px){
+ .reports .metrics,.habitDetail .statLine,.statLine{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .metrics .stat{padding:12px}.metrics .stat h2{font-size:20px}
+ .metrics .stat small{font-size:12px}
+ .reportGroup summary{gap:8px}
+ .habitReportRow{grid-template-columns:minmax(0,1fr) 55px 18px;gap:7px}
+ .goalBar{grid-area:2/1/3/-1}
+ .illustration.insight>div{max-width:100%}
+ .insight .modes{padding:3px}
+ .insight .modes button{font-size:13px;padding:6px 7px}
+ day-plot text{font-size:11px}
+ .habitDetail .statLine{padding:12px}
+}
