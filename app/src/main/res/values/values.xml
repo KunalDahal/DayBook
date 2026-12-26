@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="cream">#FFF0D9</color>
+  <color name="paper">#FCF9F2</color>
+  <color name="bar">#F6F0E4</color>
+  <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:windowBackground">@drawable/splash</item>
+    <item name="android:statusBarColor">@color/paper</item>
+    <item name="android:navigationBarColor">@color/bar</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:colorAccent">#51683D</item>
+  </style>
+</resources>
