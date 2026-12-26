@@ -40,29 +40,6 @@ A private, offline diary for Android: journal, mood, water, habits, expenses, bo
 - Backups leave out the text and media of letters that are still sealed.
 - Dates use Indian Standard Time and money is shown in ₹.
 
-## Build from source
-
-The app is a small Java Android shell around an HTML, CSS and JavaScript interface. It does not use Gradle or Flutter.
-
-```
-app/src/main/
-  AndroidManifest.xml   app id and version
-  java/                 Android shell: storage, file picker, backup
-  res/                  icons and splash screen
-  assets/daybook/       the interface and on-device data logic
-scripts/build.sh        build and sign
-docs/                   developer notes
-```
-
-Create your own signing key once, and keep it **outside** this folder:
-
-```sh
-keytool -genkeypair -keystore ~/keys/daybook.keystore -alias daybook -keyalg RSA -keysize 2048 -validity 10000
-KEYSTORE=~/keys/daybook.keystore KEYPASS=yourpassword sh scripts/build.sh
-```
-
-The script lists the tools it needs. An APK signed with your own key cannot update an installed official one.
-
 ## License
 
 [MIT](LICENSE) © 2026 Kunal Dahal. See [third-party notices](THIRD_PARTY_NOTICES.md).
